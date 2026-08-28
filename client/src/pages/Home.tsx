@@ -104,7 +104,6 @@ export default function Home() {
       <header className="relative z-20 border-b border-[#d9d5ca] bg-[#fbfaf6]/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-[1440px] items-center justify-between px-5 py-4 lg:px-10">
           <a href="#top" className="flex items-center gap-3" aria-label="小伍资料工作台首页">
-            <img src="/manus-storage/resource-hub-logo_316dbacc.png" className="h-10 w-10 rounded-xl" alt="小伍资料工作台标记" />
             <div className="leading-none"><p className="font-mono text-[10px] uppercase tracking-[0.24em] text-[#618495]">WU / WORKBENCH</p><p className="mt-1 font-serif text-lg font-semibold">小伍建站资料库</p></div>
           </a>
           <nav className="hidden items-center gap-8 text-sm font-medium lg:flex"><a href="#library" className="transition-colors hover:text-[#47aeca]">资料索引</a><a href="#path" className="transition-colors hover:text-[#47aeca]">建站路径</a><a href="#accompany" className="transition-colors hover:text-[#47aeca]">陪跑服务</a></nav>
