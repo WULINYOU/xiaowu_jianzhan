@@ -125,7 +125,7 @@ export default function Home() {
               <div className="mt-12 grid max-w-lg grid-cols-3 gap-5 border-t border-[#cfd0c8] pt-5"><div><p className="font-mono text-2xl font-bold">11</p><p className="mt-1 text-xs text-[#687486]">个资料包</p></div><div><p className="font-mono text-2xl font-bold">4</p><p className="mt-1 text-xs text-[#687486]">个建站阶段</p></div><div><p className="font-mono text-2xl font-bold">0</p><p className="mt-1 text-xs text-[#687486]">空泛承诺</p></div></div>
             </div>
             <div className="relative min-h-[370px] lg:min-h-[480px]">
-              <div className="absolute right-0 top-2 w-[92%] rotate-[2deg] overflow-hidden border-[10px] border-[#fffdf7] bg-[#fffdf7] shadow-[0_24px_60px_rgba(23,37,59,0.16)] lg:w-[88%]"><img src="/manus-storage/resource-hub-hero_c50f31a9.png" alt="纸上工作台与独立站建站资料" className="aspect-[4/3] w-full object-cover" /></div>
+              <div className="absolute right-0 top-2 w-[92%] rotate-[2deg] overflow-hidden border-[10px] border-[#fffdf7] bg-[#fffdf7] shadow-[0_24px_60px_rgba(23,37,59,0.16)] lg:w-[88%]"><img src="/assets/resource-hub-hero.png" alt="纸上工作台与独立站建站资料" className="aspect-[4/3] w-full object-cover" /></div>
               <div className="absolute bottom-2 left-0 z-10 w-48 -rotate-6 border border-[#17253b] bg-[#f5d861] p-4 shadow-[6px_6px_0_#17253b] lg:bottom-8 lg:left-4"><p className="font-mono text-[10px] uppercase tracking-[0.14em]">note / 01</p><p className="mt-3 font-serif text-xl font-semibold leading-tight">先把这张表填完，再买主题。</p><div className="mt-4 h-1 w-12 bg-[#47aeca]" /></div>
               <div className="absolute right-0 top-1 z-10 rounded-full bg-[#47aeca] px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-widest text-[#10283a]">可保存 / 可执行</div>
             </div>
